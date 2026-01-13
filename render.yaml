@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: nuxt-finance-tracker
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: node .output/server/index.mjs
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 10000
